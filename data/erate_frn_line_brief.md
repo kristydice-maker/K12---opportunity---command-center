@@ -1,6 +1,6 @@
 # E-Rate FRN Line Item Brief
 
-Generated: 2026-12-02 11:18 UTC
+Generated: 2026-12-03 15:17 UTC
 
 Product- and service-level detail from current USAC FRN line items.
 
