@@ -1,6 +1,6 @@
 # E-Rate Account Intelligence Brief
 
-Generated: 2026-12-08 02:45 UTC
+Generated: 2026-12-08 23:54 UTC
 
 Consolidated Form 470, Form 471 / FRN, and FRN line-item intelligence for monitored E-Rate accounts.
 
@@ -40,14 +40,14 @@ Review the current E-Rate activity for adjacent technology, services, competitiv
 
 ### Form 471 / FRN Outcomes
 
-- **FRN 2699021332** — Data Transmission and/or Internet Access; Charter Communications Operating, LLC (CARRIER); pre-discount cost $36,396.00
-  - Miscellaneous | Qty 0 | Eligible cost $396.00
-  - Fiber | Qty 0 | Eligible cost $36,000.00
 - **FRN 2699021338** — Data Transmission and/or Internet Access; Charter Communications Operating, LLC (CARRIER); pre-discount cost $129,748.80
   - Miscellaneous | Qty 0 | Eligible cost $4,048.80
   - Fiber | Qty 0 | Eligible cost $54,600.00
   - Fiber | Qty 0 | Eligible cost $36,000.00
   - Fiber | Qty 0 | Eligible cost $35,100.00
+- **FRN 2699021332** — Data Transmission and/or Internet Access; Charter Communications Operating, LLC (CARRIER); pre-discount cost $36,396.00
+  - Miscellaneous | Qty 0 | Eligible cost $396.00
+  - Fiber | Qty 0 | Eligible cost $36,000.00
 
 ### Recommended Action
 
