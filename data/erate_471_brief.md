@@ -1,6 +1,6 @@
 # E-Rate Form 471 / FRN Outcome Brief
 
-Generated: 2026-12-08 02:25 UTC
+Generated: 2026-12-08 23:41 UTC
 
 This report summarizes current Form 471 funding requests and FRN outcomes for monitored E-Rate accounts.
 
@@ -308,27 +308,6 @@ No FY2026 or FY2027 current Form 471 / FRN activity found.
 
 ### Form 471 261016964
 
-#### FRN 2699021332
-
-- **Funding Year:** 2026
-- **Service Type:** Data Transmission and/or Internet Access
-- **Funding Status:** Funded
-- **Selected Provider:** Charter Communications Operating, LLC
-- **Provider Classification:** CARRIER
-- **Contract Number:** Not listed
-- **Establishing Form 470:** 240012370
-- **Service Start:** 2026-07-01
-- **Contract Expiration:** 2027-06-30
-- **Service Delivery Deadline:** 2027-06-30
-- **Monthly Eligible Cost:** $3,033.00
-- **Total Pre-Discount Cost:** $36,396.00
-- **Funding Request:** $21,837.60
-- **Discount Rate:** 60%
-- **Form 486 Status:** Approved
-
-**Competitive Interpretation:**
-This appears to be a carrier/connectivity award. Treat it as account infrastructure intelligence rather than a direct VAR competitive loss.
-
 #### FRN 2699021338
 
 - **Funding Year:** 2026
@@ -344,6 +323,27 @@ This appears to be a carrier/connectivity award. Treat it as account infrastruct
 - **Monthly Eligible Cost:** $10,812.40
 - **Total Pre-Discount Cost:** $129,748.80
 - **Funding Request:** $77,849.28
+- **Discount Rate:** 60%
+- **Form 486 Status:** Approved
+
+**Competitive Interpretation:**
+This appears to be a carrier/connectivity award. Treat it as account infrastructure intelligence rather than a direct VAR competitive loss.
+
+#### FRN 2699021332
+
+- **Funding Year:** 2026
+- **Service Type:** Data Transmission and/or Internet Access
+- **Funding Status:** Funded
+- **Selected Provider:** Charter Communications Operating, LLC
+- **Provider Classification:** CARRIER
+- **Contract Number:** Not listed
+- **Establishing Form 470:** 240012370
+- **Service Start:** 2026-07-01
+- **Contract Expiration:** 2027-06-30
+- **Service Delivery Deadline:** 2027-06-30
+- **Monthly Eligible Cost:** $3,033.00
+- **Total Pre-Discount Cost:** $36,396.00
+- **Funding Request:** $21,837.60
 - **Discount Rate:** 60%
 - **Form 486 Status:** Approved
 
