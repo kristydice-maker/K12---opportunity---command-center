@@ -1,6 +1,6 @@
 # E-Rate Account Intelligence Brief
 
-Generated: 2026-12-11 06:22 UTC
+Generated: 2026-12-12 06:20 UTC
 
 Consolidated Form 470, Form 471 / FRN, and FRN line-item intelligence for monitored E-Rate accounts.
 
@@ -40,14 +40,14 @@ Review the current E-Rate activity for adjacent technology, services, competitiv
 
 ### Form 471 / FRN Outcomes
 
+- **FRN 2699021332** — Data Transmission and/or Internet Access; Charter Communications Operating, LLC (CARRIER); pre-discount cost $36,396.00
+  - Miscellaneous | Qty 0 | Eligible cost $396.00
+  - Fiber | Qty 0 | Eligible cost $36,000.00
 - **FRN 2699021338** — Data Transmission and/or Internet Access; Charter Communications Operating, LLC (CARRIER); pre-discount cost $129,748.80
   - Miscellaneous | Qty 0 | Eligible cost $4,048.80
   - Fiber | Qty 0 | Eligible cost $54,600.00
   - Fiber | Qty 0 | Eligible cost $36,000.00
   - Fiber | Qty 0 | Eligible cost $35,100.00
-- **FRN 2699021332** — Data Transmission and/or Internet Access; Charter Communications Operating, LLC (CARRIER); pre-discount cost $36,396.00
-  - Miscellaneous | Qty 0 | Eligible cost $396.00
-  - Fiber | Qty 0 | Eligible cost $36,000.00
 
 ### Recommended Action
 
@@ -99,6 +99,8 @@ Account intelligence: current activity is primarily carrier/connectivity. Track 
 
 ### Form 471 / FRN Outcomes
 
+- **FRN 2699058488** — Data Transmission and/or Internet Access; Unite Private Networks, LLC (CARRIER); pre-discount cost $10,500.00
+  - Fiber | Qty 0 | Eligible cost $10,500.00
 - **FRN 2699056474** — Data Transmission and/or Internet Access; Unite Private Networks, LLC (CARRIER); pre-discount cost $270,050.88
   - Miscellaneous | Qty 0 | Eligible cost $9,603.48
   - Fiber | Qty 0 | Eligible cost $260,447.40
@@ -108,8 +110,6 @@ Account intelligence: current activity is primarily carrier/connectivity. Track 
 - **FRN 2699058642** — Data Transmission and/or Internet Access; Zayo Group, LLC (CARRIER); pre-discount cost $96,752.16
   - Fiber | Qty 0 | Eligible cost $46,008.00
   - Miscellaneous | Qty 0 | Eligible cost $4,736.16
-- **FRN 2699058488** — Data Transmission and/or Internet Access; Unite Private Networks, LLC (CARRIER); pre-discount cost $10,500.00
-  - Fiber | Qty 0 | Eligible cost $10,500.00
 
 ### Recommended Action
 
