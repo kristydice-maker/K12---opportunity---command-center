@@ -1,6 +1,6 @@
 # E-Rate Opportunity Brief
 
-Generated: 2026-12-15 09:40 UTC
+Generated: 2026-12-16 05:40 UTC
 
 Current USAC Form 470 intelligence for monitored accounts.
 
