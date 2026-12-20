@@ -1,6 +1,6 @@
 # E-Rate Opportunity Brief
 
-Generated: 2026-12-19 16:39 UTC
+Generated: 2026-12-20 16:58 UTC
 
 Current USAC Form 470 intelligence for monitored accounts.
 
@@ -85,11 +85,25 @@ The Allowable Contract Date has passed recently. Check for award activity, Form 
 ## Coppell ISD
 
 **BEN:** 140450
-**Solution Fit:** NONE
-**Opportunity Type:** General E-Rate
-**Opportunity Timing:** NO CURRENT ACTIVITY
+**Solution Fit:** HIGH
+**Opportunity Type:** Networking
+**Opportunity Timing:** PRE-ACD
 
-No FY2026 or FY2027 current Form 470 activity found.
+### Form 470 270005113
+
+- **Funding Year:** 2027
+- **Status:** Certified
+- **Certified:** 2026-11-30
+- **Allowable Contract Date:** 2027-01-15
+- **Timing:** PRE-ACD
+- **Service Type:** Internal Connections, Basic Maintenance of Internal Connections, Managed Internal Broadband Services
+- **Requested Functions:** Switches and Necessary Software and Licenses, Switches, Antennas, Connectors, and Related Components, Uninterruptable Power Supply/Battery Backup and Necessary Software and Licenses, Uninterruptable Power Supply/Battery Backup, Cabling, Existing Equipment
+- **Manufacturer:** Juniper Networks or equivalent, Juniper Networks
+- **Form 470:** [Open USAC Form 470](https://publicdata.usac.org/EPC/Prd/Form470/270005113/140450/23098792-USAC_FCC_FORM_470_APPLICATION_270005113_CERTIFIED.pdf)
+- **RFP:** [Open RFP Document](https://publicdata.usac.org/EPC/Prd/Form470/270005113/140450/23098784-COPP%20470%20270005113C2%20Addendum%201%20QandA.pdf)
+
+**Suggested Sales Action:**
+Review the Form 470 and RFP promptly. The Allowable Contract Date has not yet passed. The requested technology aligns with Netsync networking capabilities, including switching, wireless, routing, licensing, and services.
 
 ---
 
